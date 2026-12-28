@@ -1,0 +1,4 @@
+﻿  源.c
+D:\MyCodes\VS\source\DataStructure5\源.c(53,1): warning C4715: “finalone”: 不是所有的控件路径都返回值
+D:\MyCodes\VS\source\DataStructure5\源.c(86,1): warning C4715: “finalone2”: 不是所有的控件路径都返回值
+  DataStructure.vcxproj -> D:\MyCodes\VS\source\DataStructure5\x64\Debug\DataStructure5.exe
