@@ -1,0 +1,10 @@
+﻿  源1.cpp
+D:\MyCodes\VS\source\DataStructure13\源1.cpp(21,13): warning C4473: “scanf_s”: 没有为格式字符串传递足够的参数
+      D:\MyCodes\VS\source\DataStructure13\源1.cpp(21,13):
+      占位符和其参数预计 2 可变参数，但提供的却是 1 参数
+      D:\MyCodes\VS\source\DataStructure13\源1.cpp(21,13):
+      缺失的可变参数 2 为格式字符串“%c”所需
+      D:\MyCodes\VS\source\DataStructure13\源1.cpp(21,13):
+      此参数用作缓冲区大小
+  
+  DataStructure13.vcxproj -> D:\MyCodes\VS\source\DataStructure13\x64\Debug\DataStructure13.exe
