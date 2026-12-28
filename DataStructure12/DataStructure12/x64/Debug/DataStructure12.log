@@ -1,0 +1,3 @@
+﻿  源.cpp
+D:\MyCodes\VS\source\DataStructure12\源.cpp(149,1): warning C4715: “searchHC”: 不是所有的控件路径都返回值
+  DataStructure12.vcxproj -> D:\MyCodes\VS\source\DataStructure12\x64\Debug\DataStructure12.exe
