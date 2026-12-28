@@ -1,0 +1,4 @@
+﻿  4_10.cpp
+D:\MyCodes\VS\source\DataStructure_7\4_10.cpp(106,1): warning C4715: “Move”: 不是所有的控件路径都返回值
+D:\MyCodes\VS\source\DataStructure_7\4_10.cpp(72,1): warning C4715: “canMove”: 不是所有的控件路径都返回值
+  DataStructure_7.vcxproj -> D:\MyCodes\VS\source\DataStructure_7\x64\Debug\DataStructure_7.exe
